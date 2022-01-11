@@ -1,4 +1,4 @@
 Welcome to the qargparser wiki!
 
 
-Read the [documentation](https://github.com/gabrielakpo/qargparser) 
+Read the [documentation](https://gabrielakpo.github.io/qargparser/) 
